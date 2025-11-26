@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Bolos</title>
+    <link rel="icon" type="image/png" href=".\img\logo.png">
+    
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="bolos.css">
+</head>
+<body>
+    <body>
+    <header>
+        <p>Vitor Pães - Pizza Delivery</p>
+    </header>
+
+    <nav>
+        <div class="img">
+            <img src=".\img\logo.png" alt="img">
+        </div>
+        <div class="option">
+            <p>
+                <a href="./index.html">Home</a>
+                <a href=".\pizza.html">Pizzas</a>
+                <a href=".\paes.html">Paões</a>
+                <a href=".\bolos.html">Bolos</a>
+                <a href="./bebidas.html">Bebidas</a>
+            </p>
+
+        </div>
+        
+    </nav>
+    
+
+    <div class="container py-5">
+        <h1>Catálogo de Bolos</h1>
+
+        <div class="row g-4">
+
+            <div class="col-sm-6 col-md-4">
+                <div class="card bolo-card h-100">
+                    <img src="./img bolo/Bolo de cenoura.jpg" class="card-img-top" alt="Bolo de Cenoura">
+                    <div class="card-body info">
+                        <h5 class="card-title">Bolo de Cenoura com Cobertura de Chocolate</h5>
+                        <p class="card-text">Bolo caseiro de cenoura, macio e aerado, finalizado com uma cremosa e aveludada cobertura de brigadeiro.</p>
+                        <span class="preco">R$ 6,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4">
+                <div class="card bolo-card h-100">
+                    <img src="./img bolo/Formigueiro.jpg" class="card-img-top" alt="Bolo Formigueiro">
+                    <div class="card-body info">
+                        <h5 class="card-title">Bolo Formigueiro</h5>
+                        <p class="card-text">É um bolo clássico com uma massa fofinha, geralmente de baunilha, que leva chocolate granulado espalhado na massa, lembrando um formigueiro. </p>
+                        <span class="preco">R$ 12,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4">
+                <div class="card bolo-card h-100">
+                    <img src="./img bolo/Bolo de Laranja.jpg" class="card-img-top" alt="Bolo de Laranja">
+                    <div class="card-body info">
+                        <h5 class="card-title">Bolo de Laranja</h5>
+                        <p class="card-text">É marcante e equilibrado: doce na medida certa, com um toque cítrico natural que vem do suco e das raspas da fruta..</p>
+                        <span class="preco">R$ 10,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4">
+                <div class="card bolo-card h-100">
+                    <img src="./img bolo/Bolo de Fuba.jpg" class="card-img-top" alt="Bolo de Fuba">
+                    <div class="card-body info">
+                        <h5 class="card-title">Bolo de Fuba</h5>
+                        <p class="card-text">É uma iguaria tradicional da culinária brasileira, conhecida por sua textura macia e sabor caseiro de milho.</p>
+                        <span class="preco">R$ 10,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4">
+                <div class="card bolo-card h-100">
+                    <img src="./img bolo/Bolo de Paçoca.jpg" class="card-img-top" alt="Bolo de Paçoca">
+                    <div class="card-body info">
+                        <h5 class="card-title">Bolo de Paçoca</h5>
+                        <p class="card-text">É uma sobremesa brasileira que se destaca pelo seu sabor marcante de amendoim torrado, combinado com a doçura e um leve toque salgado característicos da paçoca, um doce tradicional de festas juninas.  </p>
+                        <span class="preco">R$ 12,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4">
+                <div class="card bolo-card h-100">
+                    <img src="./img bolo/Bolo de Chocolate.jpg" class="card-img-top" alt="Bolo de Chocolate">
+                    <div class="card-body info">
+                        <h5 class="card-title">Bolo de Chocolate</h5>
+                        <p class="card-text">É uma sobremesa clássica e amplamente apreciada, conhecida pelo seu sabor rico e intenso de cacau.  </p>
+                        <span class="preco">R$ 10,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-md-4">
+                <div class="card bolo-card h-100">
+                    <img src="./img bolo/Bolo de Milho.jpg" class="card-img-top" alt="Bolo de Milho">
+                    <div class="card-body info">
+                        <h5 class="card-title">Bolo de Milho</h5>
+                        <p class="card-text"> é um bolo tradicional brasileiro, feito com milho em sua composição, resultando em uma massa úmida e amarelada.</p>
+                        <span class="preco">R$ 12,00</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+    // Seleciona todos os cards de bolos
+    const bolos = document.querySelectorAll('.bolo-card');
+
+    bolos.forEach(bolo => {
+        bolo.addEventListener('click', () => {
+
+            // 1️⃣
+ 
+            const logged = localStorage.getItem("isLogged");
+
+            if (!logged) {
+                alert("Você precisa estar logado para escolher um bolo.");
+                window.location.href = "login.html"; // Redireciona para o formulário
+                return; // Impede qualquer outra ação
+            }
+
+            bolos.forEach(b => {
+                b.classList.remove('selecionada');
+                b.querySelector('.preco').classList.remove('preco-destacado');
+            });
+
+            bolo.classList.add('selecionada');
+            bolo.querySelector('.preco').classList.add('preco-destacado');
+        });
+    });
+</script>
+</body>
+</html>
