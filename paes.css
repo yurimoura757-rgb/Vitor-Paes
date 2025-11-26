@@ -115,6 +115,9 @@ h1 {
 
 .info {
     padding: 15px 20px;
+    display: flex;
+    flex-direction: column; 
+    height: 100%;
 }
 
 .info h2 {
@@ -131,6 +134,7 @@ h1 {
 }
 
 .preco {
+    margin-top: auto;
     font-size: 18px;
     font-weight: bold;
     color: #27ae60;
